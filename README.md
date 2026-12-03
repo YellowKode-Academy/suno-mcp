@@ -19,6 +19,19 @@ Instead of manually calling the API, you can just tell Claude:
 
 ...and Claude handles the full generation flow automatically.
 
+### Suno's official MCP vs this package
+
+Suno launched an official MCP server in beta on October 28, 2026 (`https://api.suno.com/mcp`). It uses your Suno account and Suno plan credits, saves songs to your Suno library, and does covers, extensions, mashups and playlists. If that is what you need, use it.
+
+This package (and the hosted connector at `https://mcp.sunoboard.com/mcp`) is an independent alternative, built for developers and game makers. It adds:
+
+- **Sound effects** with `generate_sfx` (with a SunoBoard `sb_` key; ElevenLabs SFX, TangoFlux, Stable Audio ambience and loops). Suno's MCP pages don't mention sound effects.
+- **Other music engines** besides Suno V6: Google Lyria 3 Pro, MiniMax Music 2.6, Stable Audio 2.5 and ElevenLabs Music.
+- **Projects** to organize tracks (`create_project`, `move_to_project`, in the hosted connector) and a **REST API key** for scripts and agents.
+- **Your own sunoapi.org key** in local mode, if you prefer.
+
+Full comparison: [Suno MCP vs SunoBoard](https://sunoboard.com/suno-mcp-vs-sunoboard?utm_source=seo&utm_campaign=growth-e1). Not affiliated with Suno.
+
 ---
 
 ## Prerequisites
